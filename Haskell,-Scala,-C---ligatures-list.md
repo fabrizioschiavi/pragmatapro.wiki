@@ -1,0 +1,1 @@
+![PragmataPro Haskell ligatures list](http://www.fsd.it/fonts/pragmatapro/PragmataPro_Haskell_liga.png)
