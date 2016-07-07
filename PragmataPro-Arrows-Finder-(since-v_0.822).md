@@ -1,1 +1,1 @@
-![PragmataPro Arrows Finder](http://www.fsd.it/fonts/pragmatapro/PragmataPro_Arrows_Finder.png)
+![PragmataPro Arrows Finder](http://www.fsd.it/pragmatapro/PragmataPro_Arrows_Finder.png)
