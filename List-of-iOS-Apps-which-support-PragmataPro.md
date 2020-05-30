@@ -21,6 +21,7 @@ Editorial | – | –
 GoCoEdit | – | –
 iA Writer | – | –
 Koder | – | –
+Kodex | – | ✓
 MWeb | – | –
 Notes | – | –
 Pages | – | ✓
@@ -33,5 +34,5 @@ Working Copy | – | –
 
 App                  | In-App-Install  | Profile
 -------------- | -------------- | --------------
-Terminus | – | –
+Termius | – | –
   
