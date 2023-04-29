@@ -1,1 +1,1 @@
-![PragmataPro OpenType features](https://www.fsd.it/fonts/pragmatapro/OpenType_features.png)
+![PragmataPro OpenType features](https://fsd.it/pragmatapro/OpenType_features.png)
