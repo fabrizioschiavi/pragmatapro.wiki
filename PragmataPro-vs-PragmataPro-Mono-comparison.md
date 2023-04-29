@@ -1,0 +1,1 @@
+![All chars of PragmataPro compared to PragmataPro Mono](https://fsd.it/pragmatapro/All_chars_Mono_comparison.png)
