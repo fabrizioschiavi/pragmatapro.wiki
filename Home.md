@@ -1,4 +1,4 @@
-I don’t know if in the future my font PragmataPro™ will be open source (I hope)
+In this section you can find useful files to better understand the potentiality of PragmataPro typeface family.
 
-Meanwhile you visit the [official web page](http://www.fsd.it/fonts/pragmatapro.htm) for more informations and updates
+Visit the [official web page](http://www.fsd.it/fonts/pragmatapro.htm) for more informations and updates.
 
