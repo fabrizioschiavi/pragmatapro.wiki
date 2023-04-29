@@ -1,1 +1,1 @@
-![PragmataPro vs PragmataPro Mono vs Essential PragmataPro](https://www.fsd.it/fonts/pragmatapro/PP_PPM_EPP.png)
+![PragmataPro vs PragmataPro Mono vs Essential PragmataPro](https://fsd.it/pragmatapro/PP_PPM_EPP.png)
